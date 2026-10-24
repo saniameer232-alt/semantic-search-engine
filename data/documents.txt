@@ -1,0 +1,12 @@
+
+Python is a programming language used for automation and data science.
+
+Machine learning enables computers to learn patterns from data.
+
+Deep learning uses neural networks to solve complex problems.
+
+Semantic search finds information based on meaning instead of exact keyword matching.
+
+LangChain helps developers build applications using language models, documents, and retrieval systems.
+
+FAISS is a library used for efficient similarity search over numerical vectors.
