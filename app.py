@@ -1,5 +1,7 @@
 
 import streamlit as st
+import hashlib
+from pathlib import Path
 from search import build_search_engine, search_documents
 
 # ---------------- PAGE CONFIG ----------------
@@ -84,9 +86,17 @@ def clear_chat():
 
 
 # ---------------- LOAD SEARCH ENGINE ----------------
+DOCUMENTS_PATH = Path(__file__).parent / "data" / "documents.txt"
+
+
 @st.cache_resource
-def load_engine():
+def load_engine(documents_version):
     return build_search_engine()
+
+
+documents_version = hashlib.md5(
+    DOCUMENTS_PATH.read_bytes()
+).hexdigest()
 
 
 # ---------------- SIDEBAR ----------------
@@ -173,7 +183,8 @@ if search_clicked:
     else:
         try:
             with st.spinner("Searching relevant documents..."):
-                vector_store = load_engine()
+                vector_store = load_engine(documents_version)
+
                 results = search_documents(
                     vector_store,
                     question,
