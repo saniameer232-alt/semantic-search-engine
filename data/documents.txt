@@ -1,12 +1,16 @@
 
-Python is a programming language used for automation and data science.
+Python is a high-level programming language used for automation, web development, artificial intelligence, and data science.
 
-Machine learning enables computers to learn patterns from data.
+Artificial Intelligence (AI) is a field of computer science that enables machines to perform tasks that normally require human intelligence, such as reasoning, problem-solving, learning, and decision-making.
 
-Deep learning uses neural networks to solve complex problems.
+Machine Learning is a subset of Artificial Intelligence that enables computers to learn patterns from data and make predictions without being explicitly programmed for every task.
 
-Semantic search finds information based on meaning instead of exact keyword matching.
+Deep Learning is a subset of Machine Learning that uses multi-layer neural networks to learn complex patterns from large amounts of data.
 
-LangChain helps developers build applications using language models, documents, and retrieval systems.
+Natural Language Processing (NLP) is a branch of Artificial Intelligence that enables computers to understand, interpret, process, and generate human language.
 
-FAISS is a library used for efficient similarity search over numerical vectors.
+Semantic Search finds information based on the meaning and context of a query instead of relying only on exact keyword matching.
+
+LangChain is a framework that helps developers build applications using language models, documents, and retrieval systems.
+
+FAISS is a library developed for efficient similarity search and clustering of numerical vectors.
